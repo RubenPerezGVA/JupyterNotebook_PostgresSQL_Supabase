@@ -1,0 +1,9 @@
+/.venc
+.idea
+*.iml
+*.log
+*.tmp
+*.bak
+.venv
+__pycache__/
+*.pyc
